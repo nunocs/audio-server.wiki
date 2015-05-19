@@ -1,12 +1,17 @@
 19-05-2015
 
+# Small Issues
+
 - processor listener positions in config (2 bytes for processor base flags?)
-- finish keyframe implementation and tests (playbackState != PLAYING)
 - variable period size
 - explicit size types (everywhere)
+- core::waves filename = string
+
+# Large Isuues
+
+- finish keyframe implementation and tests (playbackState != PLAYING)
 - separate config cases and complex methods, into smaller methods
 - implement playback states
-- core::waves filename = string
 - kf start in msecs (method for conversion)
 - wave generator must manage wave variables: upon wave filename change: same wav -> maintain position; different wave -> position=0 (managed by playback states)
 - script has a playbackCommand var, wave has a playbackState var
