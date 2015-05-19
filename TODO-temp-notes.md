@@ -14,3 +14,7 @@
  will manage its playbackState according to the command received.
 - keframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
 - primitive phase must start at zero
+- script::render -> kf existence commands playback state
+- script::render -> loop the keyframes instad of the buffer samples
+
+
