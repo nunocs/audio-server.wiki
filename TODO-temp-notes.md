@@ -6,6 +6,7 @@
 - variable period size
 - explicit size types (everywhere)
 - core::waves filename = string
+- core::set_period updates all buffer sizes
 
 # Large Issues
 
