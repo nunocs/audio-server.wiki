@@ -3,18 +3,18 @@
 - processor listener positions in config (2 bytes for processor base flags?)
 - finish keyframe implementation and tests (playbackState != PLAYING)
 - variable period size
-- explicit size types
-- separate config cases into methods
-- playback states
+- explicit size types (everywhere)
+- separate config cases and complex methods, into smaller methods
+- implement playback states
 - core::waves filename = string
-- kf start in msecs
-- wave generator must manage wave variables: upon wave filename change: same wav->maiain position, different wave->position=0
+- kf start in msecs (method for conversion)
+- wave generator must manage wave variables: upon wave filename change: same wav -> maintain position; different wave -> position=0 (managed by playback states)
 - script has a playbackCommand var, wave has a playbackState var
 - waveConfigData has a playback command field. wave::config (and possibly other methods)
  will manage its playbackState according to the command received.
-- keframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
+- keyframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
 - primitive phase must start at zero
 - script::render -> kf existence commands playback state
-- script::render -> loop the keyframes instad of the buffer samples
+- script::render -> loop the keyframes instead of the buffer samples
 
 
