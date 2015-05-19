@@ -22,5 +22,6 @@
 - primitive phase must start at zero
 - script::render -> kf existence commands playback state
 - script::render -> loop the keyframes instead of the buffer samples
+- change processor during runtime
 
 
