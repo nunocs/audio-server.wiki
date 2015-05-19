@@ -7,7 +7,7 @@
 - explicit size types (everywhere)
 - core::waves filename = string
 
-# Large Isuues
+# Large Issues
 
 - finish keyframe implementation and tests (playbackState != PLAYING)
 - separate config cases and complex methods, into smaller methods
