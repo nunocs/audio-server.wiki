@@ -14,7 +14,6 @@
 - kf start in msecs (method for conversion)
 - finish keyframe implementation and tests (playbackState != PLAYING)
 - implement playback states
-- wave generator must manage wave variables: upon wave filename change: same wav -> maintain position; different wave -> position=0 (managed by playback states)
 - script has a playbackCommand var, wave has a playbackState var
 - waveConfigData has a playback command field. wave::config (and possibly other methods)
  will manage its playbackState according to the command received.
@@ -28,4 +27,5 @@
 # DONE:
 
 - variable period size (done)
+- wave generator must manage wave variables: upon wave filename change: same wav -> maintain position; different wave -> position=0 (managed by wave::config)
 
