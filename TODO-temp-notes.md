@@ -3,7 +3,7 @@
 # Small Issues
 
 - processor listener positions in config (2 bytes for processor base flags?)
-- variable period size
+- variable period size (done)
 - explicit size types (everywhere)
 - core::waves filename = string
 - core::set_period updates all buffer sizes
