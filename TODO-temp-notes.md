@@ -3,7 +3,6 @@
 # Small Issues
 
 - processor listener positions in config (2 bytes for processor base flags?)
-- core::waves filename = string
 - separate config cases and complex methods, into smaller methods
 
 # Large Issues
@@ -27,4 +26,5 @@
 - kf start in msecs (method for conversion)
 - keyframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
 - fixed size integer types (everywhere)
+- core::waves filename = string
 
