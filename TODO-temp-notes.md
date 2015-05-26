@@ -11,7 +11,6 @@
 
 ## Keyframe implementation:
 
-- kf start in msecs (method for conversion)
 - finish keyframe implementation and tests (playbackState != PLAYING)
 - implement playback states
 - script has a playbackCommand var, wave has a playbackState var
@@ -28,4 +27,5 @@
 
 - variable period size (done)
 - wave generator must manage wave variables: upon wave filename change: same wav -> maintain position; different wave -> position=0 (managed by wave::config)
+- kf start in msecs (method for conversion)
 
