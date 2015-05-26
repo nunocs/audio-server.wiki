@@ -11,12 +11,10 @@
 
 ## Keyframe implementation:
 
-- finish keyframe implementation and tests (playbackState != PLAYING)
 - implement playback states
 - script has a playbackCommand var, wave has a playbackState var
 - waveConfigData has a playback command field. wave::config (and possibly other methods)
  will manage its playbackState according to the command received.
-- keyframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
 - script::render -> kf existence commands playback state
 - script::render -> loop the keyframes instead of the buffer samples
 
@@ -28,4 +26,5 @@
 - variable period size (done)
 - wave generator must manage wave variables: upon wave filename change: same wav -> maintain position; different wave -> position=0 (managed by wave::config)
 - kf start in msecs (method for conversion)
+- keyframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
 
