@@ -7,14 +7,6 @@
 
 # Large Issues
 
-## Keyframe implementation:
-
-- implement playback states
-- script has a playbackCommand var, wave has a playbackState var
-- waveConfigData has a playback command field. wave::config (and possibly other methods)
- will manage its playbackState according to the command received.
-- script::render -> kf existence commands playback state.
-
 - primitive phase must start at zero.
 - change processor during runtime.
 
@@ -26,5 +18,13 @@
 - keyframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
 - fixed size integer types (everywhere)
 - core::waves filename = string
+
+## Keyframe implementation:
+
 - script::render -> loop the keyframes instead of the buffer samples.
+- implement playback states
+- script has a playbackCommand var, wave has a playbackState var
+- waveConfigData has a playback command field. wave::config (and possibly other methods)
+ will manage its playbackState according to the command received.
+- script::render -> kf existence commands playback state.
 
