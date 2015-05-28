@@ -4,6 +4,7 @@
 
 - separate config cases and complex methods, into smaller methods
 - core::addSource returns the source id
+- core::addSource via generator id (not the last gen added)
 
 # Large Issues
 
