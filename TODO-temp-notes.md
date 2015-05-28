@@ -9,7 +9,6 @@
 # Large Issues
 
 - primitive phase must start at zero.
-- change processor during runtime.
 
 # DONE:
 
@@ -31,4 +30,5 @@
 
 - processor listener positions in config (2 bytes for processor base class flags)
 - processor listener orientation in config (acousticave processor)
+- change processor during runtime.
 
