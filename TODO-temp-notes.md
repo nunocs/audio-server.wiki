@@ -12,7 +12,7 @@
 
 # DONE:
 
-- variable period size (done)
+- variable period size
 - wave generator must manage wave variables: upon wave filename change: same wav -> maintain position; different wave -> position=0 (managed by wave::config)
 - kf start in msecs (method for conversion)
 - keyframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
