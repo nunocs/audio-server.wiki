@@ -18,6 +18,9 @@
 - keyframe derives from waveConfigData. This allows wave::config to manage keyframes and external config cmds.
 - fixed size integer types (everywhere)
 - core::waves filename = string
+- processor listener positions in config (2 bytes for processor base class flags)
+- processor listener orientation in config (acousticave processor)
+- change processor during runtime.
 
 ## Keyframe implementation:
 
@@ -27,8 +30,4 @@
 - waveConfigData has a playback command field. wave::config (and possibly other methods)
  will manage its playbackState according to the command received.
 - script::render -> kf existence commands playback state.
-
-- processor listener positions in config (2 bytes for processor base class flags)
-- processor listener orientation in config (acousticave processor)
-- change processor during runtime.
 
