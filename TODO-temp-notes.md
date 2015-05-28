@@ -2,7 +2,6 @@
 
 # Small Issues
 
-- processor listener positions in config (2 bytes for processor base flags?)
 - separate config cases and complex methods, into smaller methods
 
 # Large Issues
@@ -27,4 +26,7 @@
 - waveConfigData has a playback command field. wave::config (and possibly other methods)
  will manage its playbackState according to the command received.
 - script::render -> kf existence commands playback state.
+
+- processor listener positions in config (2 bytes for processor base class flags)
+- processor listener orientation in config (acousticave processor)
 
