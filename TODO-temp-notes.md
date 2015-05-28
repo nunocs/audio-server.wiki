@@ -3,6 +3,7 @@
 # Small Issues
 
 - separate config cases and complex methods, into smaller methods
+- core::addSource returns the source id
 
 # Large Issues
 
