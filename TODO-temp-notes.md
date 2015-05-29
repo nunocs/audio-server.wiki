@@ -3,7 +3,8 @@
 # Small Issues
 
 - separate config cases and complex methods, into smaller methods
-- core::addSource returns the source id
+- core::addGenerator returns generator id
+- core::addSource returns the source id, uses generator id to load the source generator
 - core::addSource via generator id (not the last gen added)
 - update test implementation (compare with script implementation)
 
