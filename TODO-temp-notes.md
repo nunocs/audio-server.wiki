@@ -1,5 +1,10 @@
 19-05-2015
 
+# Tests
+
+- Test core methods individually
+- Test wave methods individually
+
 # Observations
 
 # Small Issues
