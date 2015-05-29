@@ -13,6 +13,7 @@
 - update test implementation (compare with script implementation)
 - core:setGEn and core:addSource return signed ints (error cases...)
 - move playbackstate to wave generator
+- where is readFrame linear interpolation
 
 # Large Issues
 
