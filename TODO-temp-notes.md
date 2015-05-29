@@ -3,6 +3,7 @@
 # Observations
 
 - Core::addSource should not take a generator as input, since setSourceGenerator does that...
+- When a source has no generator it will not be processed/rendered
 
 # Small Issues
 
