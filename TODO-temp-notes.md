@@ -9,6 +9,7 @@
 
 - separate config cases and complex methods, into smaller methods
 - update test implementation (compare with script implementation)
+- core:setGEn and core:addSource return signed ints (error cases...)
 
 # Large Issues
 
