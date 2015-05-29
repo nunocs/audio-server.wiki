@@ -1,5 +1,9 @@
 19-05-2015
 
+# Observations
+
+- Core::addSource should not take a generator as input, since setSourceGenerator does that...
+
 # Small Issues
 
 - separate config cases and complex methods, into smaller methods
