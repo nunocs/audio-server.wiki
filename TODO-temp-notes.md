@@ -12,6 +12,7 @@
 # Large Issues
 
 - primitive phase must start at zero.
+- processor base has core instance so that it can update the period size (no arg in constructor)
 
 # DONE:
 
