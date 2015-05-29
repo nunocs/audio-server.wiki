@@ -8,9 +8,6 @@
 # Small Issues
 
 - separate config cases and complex methods, into smaller methods
-- core::addGenerator returns generator id
-- core::addSource returns the source id, uses generator id to load the source generator
-- core::addSource via generator id (not the last gen added)
 - update test implementation (compare with script implementation)
 
 # Large Issues
@@ -28,6 +25,9 @@
 - processor listener positions in config (2 bytes for processor base class flags)
 - processor listener orientation in config (acousticave processor)
 - change processor during runtime.
+- core::addGenerator returns generator id
+- core::addSource returns the source id, uses generator id to load the source generator
+- core::addSource via generator id (not the last gen added)
 
 ## Keyframe implementation:
 
