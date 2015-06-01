@@ -11,7 +11,6 @@
 
 - separate config cases and complex methods, into smaller methods
 - update test implementation (compare with script implementation)
-- core:setGEn and core:addSource return signed ints (error cases...)
 
 # Large Issues
 
@@ -34,6 +33,7 @@
 - core::addSource via generator id (not the last gen added)
 - readFrame linear interpolation
 - move playbackstate to wave generator
+- core:setGEn and core:addSource return signed ints (error cases...)
 
 ## Keyframe implementation:
 
