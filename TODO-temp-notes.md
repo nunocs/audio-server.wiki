@@ -11,6 +11,9 @@
 
 - separate config cases and complex methods, into smaller methods
 - update test implementation (compare with script implementation)
+- if () {
+} else {
+}
 
 # Large Issues
 
