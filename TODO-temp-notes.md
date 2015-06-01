@@ -13,7 +13,6 @@
 - update test implementation (compare with script implementation)
 - core:setGEn and core:addSource return signed ints (error cases...)
 - move playbackstate to wave generator
-- where is readFrame linear interpolation
 
 # Large Issues
 
@@ -34,6 +33,7 @@
 - core::addGenerator returns generator id
 - core::addSource returns the source id, uses generator id to load the source generator
 - core::addSource via generator id (not the last gen added)
+- readFrame linear interpolation
 
 ## Keyframe implementation:
 
