@@ -14,6 +14,7 @@
 - if () {
 } else {
 }
+- location with public coords
 
 # Large Issues
 
