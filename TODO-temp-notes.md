@@ -15,12 +15,13 @@
 } else {
 }
 - location with public coords
+- add delay field to script
 
 # Large Issues
 
 - primitive phase must start at zero.
 - processor base has core instance so that it can update the period size (no arg in constructor)
-
+- playbackState should have an END command for the script to end a loop 
 # DONE:
 
 - variable period size
