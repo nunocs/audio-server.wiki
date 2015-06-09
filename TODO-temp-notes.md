@@ -15,7 +15,6 @@
 } else {
 }
 - location with public coords
-- add delay field to script
 
 # Large Issues
 
@@ -39,6 +38,7 @@
 - readFrame linear interpolation
 - move playbackstate to wave generator
 - core:setGEn and core:addSource return signed ints (error cases...)
+- add delay field to script
 
 ## Keyframe implementation:
 
