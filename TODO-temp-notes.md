@@ -15,6 +15,7 @@
 } else {
 }
 - location with public coords
+- Remove processor input file positions
 
 # Large Issues
 
