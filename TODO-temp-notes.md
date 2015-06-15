@@ -19,6 +19,7 @@
 
 # Large Issues
 
+- processor base config: process listener position and orientation
 - primitive phase must start at zero.
 - processor base has core instance so that it can update the period size (no arg in constructor)
 - playbackState should have an END command for the script to end a loop 
