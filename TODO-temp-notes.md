@@ -16,6 +16,7 @@
 }
 - location with public coords
 - Remove processor input file positions
+- location could be coordinates.h, with position and orientation.
 
 # Large Issues
 
