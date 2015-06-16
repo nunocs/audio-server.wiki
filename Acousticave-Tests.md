@@ -1,3 +1,7 @@
+### Priority tests:
+- aave orientation
+- aave latency
+
 ## Acousticave modules (to be tested individually):
 
 - distance attenuation (id: source position = listener position)
@@ -6,7 +10,3 @@
 - reflections (image source) (id: reflections = 0)
 - reverb               (id: reverb_active = 0)
 - material absorption  (id: no materials specified in geometry)
-
-### Priority tests:
-- aave orientation
-- aave latency
